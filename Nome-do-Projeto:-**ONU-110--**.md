@@ -1,4 +1,3 @@
-Nome do Projeto: **ONU 110 +**
 **Marketing**
 	O equipamento ONU 1P, é um equipamento que poderá ser instalado tanto na residência como no “poste”.
 	Pelo fato do equipamento pode ser utilizado no “poste”, este deverá atender a tensão de 24 Volts, por ser padrão para equipamentos instalados no “poste”.
@@ -79,7 +78,7 @@ Nome do Projeto: **ONU 110 +**
 * Molde
 	_Deverá ter gavetas devido ao alto relevo das informações, aumentando assim o custo do molde._
 
-**Embalagem **
+**Embalagem**
         _Em aberto_
 **Manuais**
         _Em aberto_
